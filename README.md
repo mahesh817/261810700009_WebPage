@@ -3,5 +3,6 @@
 - **Name:** Mahesh Koeri
 - **Registration Number:** 261810700009
 - **About:** A sample single-page event website for CodeQuest built with HTML and CSS for Web Development Assignment 1.
+- **Public repository:** https://github.com/mahesh817/261810700009_WebPage
 
-> Assignment status: add the three Chrome DevTools screenshots to `screenshots/` before submitting: `styles-cascade.png`, `box-model.png`, and `full-page.png`.
+The repository includes the HTML page, stylesheet, and the three assignment screenshots in `screenshots/`.
