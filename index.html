@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CodeQuest | Sample Event Page</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    footer {
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header id="main-header">
+    <h1>CodeQuest</h1>
+    <p>A sample three-day campus coding and problem-solving event.</p>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About the Event</h2>
+      <p>
+        CodeQuest runs from <strong>Day 1<sup>st</sup> to Day 3<sup>rd</sup></strong> with hands-on
+        challenges in coding, science, and mathematics. This sample event is open to
+        <em>every</em> learner. Our motto is <i>विद्या ददाति विनयम्</i> (Knowledge brings humility).
+        <em>This is a practice page and is <strong>not linked to any real event</strong></em>.
+      </p>
+    </section>
+
+    <section id="events">
+      <h2>Events</h2>
+
+      <div class="event-card">
+        <h3 style="color: #d97706;">CodeSprint</h3>
+        <p>Solve timed algorithmic coding challenges against the clock. Team size: <b>2 members</b>.</p>
+      </div>
+
+      <div class="event-card">
+        <h3>H<sub>2</sub>O Rocket Launch</h3>
+        <p>Design and launch a pressurized H<sub>2</sub>O rocket for maximum flight distance. Team size: <b>3 members</b>.</p>
+      </div>
+
+      <div class="event-card">
+        <h3>Math Mania</h3>
+        <p>Work through logic puzzles and geometry problems like a<sup>2</sup> + b<sup>2</sup> = c<sup>2</sup>. Team size: <b>1–2 members</b>.</p>
+      </div>
+
+      <div class="button-group">
+        <button type="button" class="btn"><i class="fa-solid fa-compass"></i> Explore Events</button>
+        <button type="button" class="btn"><i class="fa-solid fa-list-check"></i> View Rounds</button>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <ul class="contact-list">
+        <li><i class="fa-solid fa-envelope"></i> sample@example.com</li>
+        <li><i class="fa-solid fa-phone"></i> 00000 00000</li>
+        <li><i class="fa-solid fa-location-dot"></i> Room 101</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; CodeQuest &mdash; practice page by Mahesh Koeri.</p>
+  </footer>
+</body>
+</html>
+<!-- The inline style on the CodeSprint <h3> wins over the external style.css h3 rule because inline styles have higher CSS specificity than element selectors. -->
